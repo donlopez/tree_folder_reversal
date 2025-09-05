@@ -1,0 +1,5 @@
+└── Tree Reversal (files:2 | all:8, size:777 B | all:28.03 MB)
+    ├── out (files:0 | all:5, size:0 B | all:13.66 MB)
+    │   └── production (files:0 | all:5, size:0 B | all:13.66 MB)
+    │       └── Tree Reversal (files:5 | all:5, size:13.66 MB | all:13.66 MB)
+    └── src (files:1 | all:1, size:13.61 MB | all:13.61 MB)
